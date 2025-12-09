@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @Dapedro78
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Rhythm Tennis (Working Title)
 
-<!---
-Dapedro78/Dapedro78 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+This repository tracks the technical design for **Rhythm Tennis**, a mobile rhythm-sports game where players perform tennis-swing gestures in time with music. The device camera powers on-device pose recognition, while audio analysis generates beat-synced gameplay patterns from user-imported songs.
+
+- Core documentation: [TECHNICAL_DESIGN.md](TECHNICAL_DESIGN.md)
+- UI documentation: [UI_DESIGN.md](UI_DESIGN.md)
+- Platforms: Android / iOS
+- Key tech: Camera-based motion recognition, audio beat mapping, Unity/Unreal rendering
+
+The project is currently in the design phase; gameplay prototypes and assets will be added as they are developed.
